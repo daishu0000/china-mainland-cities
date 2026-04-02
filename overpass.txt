@@ -1,0 +1,18 @@
+[out:json][timeout:180];
+rel["boundary"="administrative"]["name"="中国"];
+map_to_area -> .searchArea;
+(
+node["place:CN"="county"](area.searchArea);
+node["place:CN"="county-level_city"](area.searchArea);
+node["place:CN"="autonomous_county"](area.searchArea);
+node["place:CN"="district"](area.searchArea);
+node["place:CN"="banner"](area.searchArea);
+node["place:CN"="autonomous_banner"](area.searchArea);
+node["place:CN"="forestry_district"](area.searchArea);
+node["place:CN"="special_district"](area.searchArea);
+node["capital"=5](area.searchArea);
+node["capital"=4](area.searchArea);
+node["capital"="yes"](area.searchArea);
+
+);
+out geom;
