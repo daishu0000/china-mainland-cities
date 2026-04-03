@@ -4655,7 +4655,7 @@
         "name:zh-Hant": "茌平區",
         "name:zh-Latn-pinyin": "Chípíng Qū",
         "place": "city",
-        "place:CN": "county",
+        "place:CN": "district",
         "wikidata": "Q1074561",
         "wikipedia": "zh:茌平区"
       }
@@ -29340,7 +29340,7 @@
         "old_name:zh": "太谷县",
         "old_name:zh-Hant": "太谷縣",
         "place": "city",
-        "place:CN": "county",
+        "place:CN": "district",
         "population": "322099",
         "population:date": "2020-11-01",
         "short_name": "太谷",
@@ -79352,7 +79352,7 @@
         "name:zh-Latn-pinyin": "Túnliú Qū",
         "old_name": "屯留縣",
         "place": "city",
-        "place:CN": "county",
+        "place:CN": "district",
         "short_name": "屯留",
         "source:name": "GNS",
         "wikidata": "Q1197030",
