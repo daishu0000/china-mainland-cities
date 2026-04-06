@@ -2,9 +2,11 @@
 rel["boundary"="administrative"]["name"="中国"];
 map_to_area -> .searchArea;
 (
-    node["capital"="yes"](area.searchArea);
-    node["capital"=4](area.searchArea);
-    node["capital"=5](area.searchArea);
+    node(25248662);
+    node(778910398);
+    node(244082077);
+    node(734098547);
+    node["place:CN"="prefecture-level_city"](area.searchArea);
     node["place:CN"="county"](area.searchArea);
     node["place:CN"="county-level_city"](area.searchArea);
     node["place:CN"="autonomous_county"](area.searchArea);
